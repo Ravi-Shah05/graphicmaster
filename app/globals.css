@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  
+  --color-gold: #FFD700;
+  --color-brand-bg: #0A0A0A;
+  --color-brand-card: #1A1A1A;
+  --color-brand-text: #F5F5F5;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-brand-text selection:bg-gold selection:text-black;
+  }
+}
+
+@layer utilities {
+  .text-shadow-glow {
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+  }
+}
