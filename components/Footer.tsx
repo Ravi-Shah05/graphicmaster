@@ -7,10 +7,10 @@ export default function Footer() {
         <div>
           <div className="flex items-center gap-2 mb-4">
             <div className="w-6 h-6 bg-gold rounded-sm flex items-center justify-center">
-              <span className="text-black font-black text-sm italic">G</span>
+              <span className="text-black font-black text-sm italic">J</span>
             </div>
             <span className="text-lg font-bold tracking-tighter uppercase font-display">
-              graphic<span className="text-gold">master</span>
+              jaida<span className="text-gold">pixelora</span>
             </span>
           </div>
           <p className="text-sm text-white/40 max-w-sm font-light">
@@ -48,7 +48,7 @@ export default function Footer() {
         <div className="flex gap-8">
           <Link href="#" className="hover:text-white">Privacy</Link>
           <Link href="#" className="hover:text-white">Terms</Link>
-          <span className="text-white/10 italic">©2024 GRAPHICMASTER™</span>
+          <span className="text-white/10 italic">©2024 JAIDA PIXELORA™</span>
         </div>
       </div>
       

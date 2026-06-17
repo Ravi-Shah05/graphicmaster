@@ -48,13 +48,13 @@ export default function ContactPage() {
 
                 <div className="group">
                   <div className="text-[10px] font-black uppercase tracking-widest text-white/30 mb-4">Email Feedback</div>
-                  <a href="mailto:production@graphicmaster.com" className="flex items-center gap-6 group-hover:translate-x-2 transition-transform">
+                  <a href="mailto:production@jaidapixelora.com" className="flex items-center gap-6 group-hover:translate-x-2 transition-transform">
                     <div className="w-14 h-14 bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-500">
                       <Mail className="w-6 h-6" />
                     </div>
                     <div>
                       <div className="text-xl font-black font-display uppercase tracking-tight italic">Technical Desk</div>
-                      <div className="text-sm text-white/40">production@graphicmaster.com</div>
+                      <div className="text-sm text-white/40">production@jaidapixelora.com</div>
                     </div>
                   </a>
                 </div>

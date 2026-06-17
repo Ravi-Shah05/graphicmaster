@@ -13,7 +13,7 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: 'GraphicMaster | Premium Digitizing & Vector Services',
+  title: 'Jaida Pixelora | Premium Digitizing & Vector Services',
   description: 'Fast, accurate, and professional embroidery digitizing and vector artwork conversion for global apparel brands.',
 };
 

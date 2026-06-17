@@ -19,10 +19,10 @@ export default function Navbar() {
     <nav className="sticky top-0 z-50 flex items-center justify-between px-6 md:px-10 py-6 border-b border-white/10 bg-brand-bg/80 backdrop-blur-md">
       <Link href="/" className="flex items-center gap-2 group">
         <div className="w-8 h-8 bg-gold rounded-sm flex items-center justify-center transition-transform group-hover:rotate-12">
-          <span className="text-black font-black text-xl italic leading-none">G</span>
+          <span className="text-black font-black text-xl italic leading-none">J</span>
         </div>
         <span className="text-xl font-bold tracking-tighter uppercase font-display">
-          graphic<span className="text-gold">master</span>
+          jaida<span className="text-gold">pixelora</span>
         </span>
       </Link>
 

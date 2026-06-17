@@ -21,7 +21,7 @@ export default function AboutPage() {
                 <span className="text-gold text-xs font-black uppercase tracking-[0.4em] mb-4 block italic leading-none">Internal Narrative</span>
                 <h1 className="text-6xl md:text-8xl font-black uppercase tracking-tighter mb-8 font-display leading-[0.9]">The<br/><span className="text-white/20">Production</span><br/>Standard.</h1>
                 <p className="text-xl text-white/50 leading-relaxed font-light mb-10 border-l-2 border-gold pl-8 italic">
-                  Founded in 2012, GraphicMaster was built to solve a single problem: high-volume production shops needed reliable, technical digital backend support.
+                  Founded in 2012, Jaida Pixelora was built to solve a single problem: high-volume production shops needed reliable, technical digital backend support.
                 </p>
                 <p className="text-lg text-white/30 leading-relaxed font-light mb-12">
                   We didn&apos;t set out to be a &quot;creative agency.&quot; We set out to be a technical partner. Our team consists of former production floor managers and senior digital designers who understand how every vector and pixel behaves across different media—from industrial textiles to large-format digital surfaces.
