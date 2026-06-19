@@ -3,21 +3,42 @@
 @theme {
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
-  
-  --color-gold: #FFD700;
-  --color-brand-bg: #0A0A0A;
-  --color-brand-card: #1A1A1A;
-  --color-brand-text: #F5F5F5;
+
+  /* Pantone 7455C — Periwinkle Blue */
+  --color-gold: #7B88D4;
+  /* Pantone 702C — Blush Pink */
+  --color-pink: #EDA8B6;
+
+  /* 84% opacity so the wave background shows through sections */
+  --color-brand-bg: rgb(13 12 24 / 84%);
+  --color-brand-card: rgb(26 24 48 / 84%);
+  --color-brand-text: #F0EFF5;
 }
 
 @layer base {
+  html {
+    background-color: #04030E;
+    scroll-behavior: smooth;
+  }
   body {
-    @apply bg-brand-bg text-brand-text selection:bg-gold selection:text-black;
+    /* Transparent body — sections use brand-bg directly */
+    @apply text-brand-text selection:bg-gold selection:text-white;
   }
 }
 
 @layer utilities {
   .text-shadow-glow {
-    text-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+    text-shadow: 0 0 20px rgba(123, 136, 212, 0.5);
+  }
+
+  .gradient-brand {
+    background: linear-gradient(135deg, #7B88D4, #EDA8B6);
+  }
+
+  .text-gradient-brand {
+    background: linear-gradient(135deg, #7B88D4, #EDA8B6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
   }
 }

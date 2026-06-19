@@ -76,7 +76,7 @@ export default function ContactPage() {
           </section>
 
           {/* Right Side: Upload Form */}
-          <section className="bg-[#0D0D0D] p-10 lg:p-20">
+          <section className="bg-brand-card p-10 lg:p-20">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -137,7 +137,7 @@ export default function ContactPage() {
                     </div>
 
                     <div className="pt-4">
-                      <button type="submit" className="w-full py-5 bg-gold text-black font-black uppercase text-xs tracking-[0.3em] hover:bg-yellow-400 transition-colors shadow-[0_20px_40px_-10px_rgba(255,215,0,0.2)]">
+                      <button type="submit" className="w-full py-5 bg-gradient-to-r from-gold to-pink text-white font-black uppercase text-xs tracking-[0.3em] hover:opacity-90 transition-opacity shadow-[0_20px_40px_-10px_rgba(107,119,200,0.3)]">
                         Launch Production Order
                       </button>
                     </div>
@@ -152,7 +152,7 @@ export default function ContactPage() {
                 <motion.div 
                   initial={{ scale: 0.9, opacity: 0 }}
                   animate={{ scale: 1, opacity: 1 }}
-                  className="bg-gold p-12 text-black text-center"
+                  className="bg-gradient-to-br from-gold to-pink p-12 text-white text-center"
                 >
                   <CheckCircle className="w-16 h-16 mx-auto mb-6" />
                   <h2 className="text-4xl font-black uppercase tracking-tighter mb-4 font-display">Files Transmitted.</h2>

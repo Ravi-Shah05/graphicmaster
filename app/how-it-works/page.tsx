@@ -64,7 +64,7 @@ export default function HowItWorksPage() {
                   transition={{ delay: i * 0.1 }}
                   className="flex gap-10 items-start relative z-10"
                  >
-                   <div className="flex-shrink-0 w-16 h-16 bg-brand-bg border border-white/20 rounded-full flex items-center justify-center text-gold shadow-[0_0_20px_rgba(255,215,0,0.1)] group-hover:bg-gold group-hover:text-black transition-all">
+                   <div className="flex-shrink-0 w-16 h-16 bg-brand-bg border border-white/20 rounded-full flex items-center justify-center text-gold shadow-[0_0_20px_rgba(107,119,200,0.2)] group-hover:bg-gold group-hover:text-white transition-all">
                      {step.icon}
                    </div>
                    <div className="pt-2">
@@ -85,7 +85,7 @@ export default function HowItWorksPage() {
                  Most orders are processed, digitized, quality-checked, and delivered in under 12 hours. We operate 24/5 to ensure your production schedule never stops.
                </p>
                <div className="flex flex-wrap gap-4">
-                  <Link href="/contact" className="px-10 py-5 bg-gold text-black font-black uppercase text-xs tracking-widest hover:bg-yellow-400 transition-colors">
+                  <Link href="/contact" className="px-10 py-5 bg-gradient-to-r from-gold to-pink text-white font-black uppercase text-xs tracking-widest hover:opacity-90 transition-opacity">
                     Upload Your Design
                   </Link>
                   <Link href="/services" className="px-10 py-5 border border-white/20 text-white font-black uppercase text-xs tracking-widest hover:bg-white/5 transition-colors">

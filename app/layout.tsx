@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Inter, Space_Grotesk } from 'next/font/google';
 import './globals.css';
+import WaveBackground from '@/components/WaveBackground';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -20,8 +21,13 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable}`}>
-      <body className="bg-[#0A0A0A] text-[#F5F5F5] font-sans antialiased min-h-screen" suppressHydrationWarning>
-        {children}
+      <body className="font-sans antialiased min-h-screen relative" suppressHydrationWarning>
+        {/* absolute wave embedded in document at z-0; content sits above at z-10 */}
+        <WaveBackground />
+        {/* id used by WaveBackground to measure true content height */}
+        <div id="page-content" className="relative" style={{ zIndex: 10 }}>
+          {children}
+        </div>
       </body>
     </html>
   );

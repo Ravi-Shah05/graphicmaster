@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { motion } from 'motion/react';
 import { MessageSquare, Upload } from 'lucide-react';
+import Image from 'next/image';
 
 const navLinks = [
   { name: 'Services', href: '/services' },
@@ -17,13 +18,16 @@ export default function Navbar() {
 
   return (
     <nav className="sticky top-0 z-50 flex items-center justify-between px-6 md:px-10 py-6 border-b border-white/10 bg-brand-bg/80 backdrop-blur-md">
-      <Link href="/" className="flex items-center gap-2 group">
-        <div className="w-8 h-8 bg-gold rounded-sm flex items-center justify-center transition-transform group-hover:rotate-12">
-          <span className="text-black font-black text-xl italic leading-none">J</span>
+      <Link href="/" className="flex items-center group">
+        <div className="relative h-14 w-52 transition-opacity group-hover:opacity-80">
+          <Image
+            src="/images/jaida-logo-cropped.png"
+            alt="Jaida Pixelora"
+            fill
+            className="object-contain object-left"
+            priority
+          />
         </div>
-        <span className="text-xl font-bold tracking-tighter uppercase font-display">
-          jaida<span className="text-gold">pixelora</span>
-        </span>
       </Link>
 
       <div className="hidden md:flex items-center gap-8 text-[11px] font-bold uppercase tracking-widest text-white/50">
@@ -51,7 +55,7 @@ export default function Navbar() {
         </Link>
         <Link
           href="/contact"
-          className="px-6 py-2 bg-gold text-black rounded-full text-[10px] font-bold uppercase tracking-wider hover:bg-yellow-400 transition-colors flex items-center gap-2"
+          className="px-6 py-2 bg-gradient-to-r from-gold to-pink text-white rounded-full text-[10px] font-bold uppercase tracking-wider hover:opacity-90 transition-opacity flex items-center gap-2 shadow-[0_0_16px_rgba(107,119,200,0.3)]"
         >
           <Upload className="w-3 h-3" />
           <span className="hidden xs:inline">Send Artwork</span>
