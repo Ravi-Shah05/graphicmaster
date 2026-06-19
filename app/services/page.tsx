@@ -65,12 +65,12 @@ export default function ServicesPage() {
       <main className="flex-1">
 
         {/* Page Header */}
-        <section className="py-20 px-6 md:px-16 border-b border-white/8 relative overflow-hidden">
+        <section className="py-12 md:py-20 px-6 md:px-16 border-b border-white/8 relative overflow-hidden">
           <div className="absolute top-0 right-0 w-1/3 h-full bg-gold/5 blur-[140px] pointer-events-none"></div>
           <div className="absolute bottom-0 left-0 w-1/4 h-1/2 bg-pink/5 blur-[100px] pointer-events-none"></div>
           <div className="max-w-7xl mx-auto relative z-10">
             <span className="text-gold text-[10px] font-black uppercase tracking-[0.5em] mb-5 block italic">Global Production Suite</span>
-            <h1 className="text-6xl md:text-8xl font-black uppercase tracking-tighter mb-6 font-display leading-none">
+            <h1 className="text-5xl md:text-8xl font-black uppercase tracking-tighter mb-6 font-display leading-none">
               Specialized<br />
               <span className="text-white/20">Production Tasking.</span>
             </h1>
@@ -82,8 +82,8 @@ export default function ServicesPage() {
         </section>
 
         {/* Services List */}
-        <section className="py-20 px-6 md:px-16">
-          <div className="max-w-7xl mx-auto space-y-24">
+        <section className="py-12 md:py-20 px-6 md:px-16">
+          <div className="max-w-7xl mx-auto space-y-16 md:space-y-24">
             {services.map((service, i) => (
               <motion.div
                 key={service.id}
@@ -95,7 +95,7 @@ export default function ServicesPage() {
               >
                 {/* Text */}
                 <div className={`lg:col-span-5 ${i % 2 !== 0 ? 'lg:order-2' : ''}`}>
-                  <div className="sticky top-28">
+                  <div className="lg:sticky lg:top-28">
                     {/* Number + icon row */}
                     <div className="flex items-center gap-4 mb-8">
                       <span className="text-[10px] font-black uppercase tracking-[0.4em] text-white/20">

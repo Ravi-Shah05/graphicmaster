@@ -39,19 +39,19 @@ export default function HowItWorksPage() {
     <div className="flex flex-col min-h-screen">
       <Navbar />
       <main className="flex-1">
-        <section className="py-24 px-6 md:px-10 border-b border-white/10">
+        <section className="py-12 md:py-24 px-6 md:px-10 border-b border-white/10">
           <div className="max-w-7xl mx-auto">
              <span className="text-gold text-xs font-black uppercase tracking-[0.4em] mb-4 block italic">The Factory Standard</span>
-             <h1 className="text-6xl md:text-8xl font-black uppercase tracking-tighter mb-8 font-display">Global<br/><span className="text-white/20">Operational Flow.</span></h1>
-             <p className="text-xl text-white/40 max-w-2xl leading-relaxed font-light">
+             <h1 className="text-5xl md:text-8xl font-black uppercase tracking-tighter mb-6 md:mb-8 font-display">Global<br/><span className="text-white/20">Operational Flow.</span></h1>
+             <p className="text-base md:text-xl text-white/40 max-w-2xl leading-relaxed font-light">
                We&apos;ve standardized the digitizing and vector conversion process to meet the extreme demands of industrial print shops.
              </p>
           </div>
         </section>
 
-        <section className="py-24 px-6 md:px-10 relative">
+        <section className="py-12 md:py-24 px-6 md:px-10 relative">
           <div className="max-w-3xl mx-auto">
-            <div className="space-y-12 relative">
+            <div className="space-y-8 md:space-y-12 relative">
                {/* Vertical Line Connector */}
                <div className="absolute left-[31px] top-4 bottom-4 w-px bg-white/10 hidden md:block"></div>
                
@@ -62,7 +62,7 @@ export default function HowItWorksPage() {
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: i * 0.1 }}
-                  className="flex gap-10 items-start relative z-10"
+                  className="flex gap-6 md:gap-10 items-start relative z-10"
                  >
                    <div className="flex-shrink-0 w-16 h-16 bg-brand-bg border border-white/20 rounded-full flex items-center justify-center text-gold shadow-[0_0_20px_rgba(107,119,200,0.2)] group-hover:bg-gold group-hover:text-white transition-all">
                      {step.icon}
@@ -75,7 +75,7 @@ export default function HowItWorksPage() {
                ))}
             </div>
 
-            <div className="mt-24 p-12 bg-white/5 border border-white/10">
+            <div className="mt-12 md:mt-24 p-8 md:p-12 bg-white/5 border border-white/10">
                <div className="flex items-center gap-3 text-gold mb-4">
                   <MailCheck className="w-5 h-5" />
                   <span className="text-[10px] font-black uppercase tracking-widest text-gold italic">Ready for shipment</span>

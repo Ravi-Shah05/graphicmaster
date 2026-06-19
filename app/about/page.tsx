@@ -11,15 +11,15 @@ export default function AboutPage() {
     <div className="flex flex-col min-h-screen">
       <Navbar />
       <main className="flex-1">
-        <section className="py-24 px-6 md:px-10">
-          <div className="max-w-7xl mx-auto flex flex-col lg:grid lg:grid-cols-12 gap-20 items-center">
+        <section className="py-14 md:py-24 px-6 md:px-10">
+          <div className="max-w-7xl mx-auto flex flex-col lg:grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
             <div className="lg:col-span-6">
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
               >
                 <span className="text-gold text-xs font-black uppercase tracking-[0.4em] mb-4 block italic leading-none">Internal Narrative</span>
-                <h1 className="text-6xl md:text-8xl font-black uppercase tracking-tighter mb-8 font-display leading-[0.9]">
+                <h1 className="text-5xl md:text-8xl font-black uppercase tracking-tighter mb-6 md:mb-8 font-display leading-[0.9]">
                   The<br /><span className="text-white/20">Production</span><br />Standard.
                 </h1>
                 <div className="w-20 h-1 bg-gradient-to-r from-gold to-pink mb-10"></div>
@@ -70,10 +70,10 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <section className="py-24 px-6 md:px-10 bg-brand-card border-y border-white/10">
+        <section className="py-14 md:py-24 px-6 md:px-10 bg-brand-card border-y border-white/10">
           <div className="max-w-7xl mx-auto text-center">
-            <h2 className="text-4xl md:text-5xl font-black uppercase tracking-tighter mb-16 font-display">Operational Philosophy</h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tighter mb-10 md:mb-16 font-display">Operational Philosophy</h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
               {[
                 { title: 'Precision', desc: 'We map every path manually. No auto-tracing. No shortcuts. Just clean production-ready vectors.' },
                 { title: 'Speed', desc: 'Communication happens in minutes, not days. We understand that your production lines cannot wait.' },

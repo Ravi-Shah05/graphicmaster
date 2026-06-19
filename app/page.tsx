@@ -38,8 +38,8 @@ export default function Home() {
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="grid grid-cols-1 lg:grid-cols-12 min-h-[85vh]">
-          <div className="lg:col-span-7 flex flex-col justify-center px-6 md:px-10 py-20 border-r border-white/10">
+        <section className="grid grid-cols-1 lg:grid-cols-12 lg:min-h-[85vh]">
+          <div className="lg:col-span-7 flex flex-col justify-center px-6 md:px-10 py-12 lg:py-20 border-b lg:border-b-0 lg:border-r border-white/10">
             <motion.div
               initial={{ x: -20 }}
               animate={{ x: 0 }}
@@ -51,12 +51,12 @@ export default function Home() {
                   Digital Mastery &amp; Graphic Production
                 </span>
               </div>
-              <h1 className="text-6xl md:text-8xl xl:text-9xl leading-[0.85] font-black uppercase tracking-tighter mb-8 font-display">
+              <h1 className="text-5xl sm:text-6xl md:text-8xl xl:text-9xl leading-[0.85] font-black uppercase tracking-tighter mb-6 lg:mb-8 font-display">
                 Precision<br />
                 <span className="text-white/20">In Every</span><br />
                 Pixel.
               </h1>
-              <p className="text-lg md:text-xl text-white/50 max-w-xl leading-relaxed font-light mb-10">
+              <p className="text-base md:text-xl text-white/50 max-w-xl leading-relaxed font-light mb-8 lg:mb-10">
                 The global backend partner for apparel brands and professional print shops.
                 <span className="text-white font-medium"> Absolute rendering </span>
                 on digitizing and high-fidelity vector conversion.
@@ -86,7 +86,7 @@ export default function Home() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.2, duration: 0.8 }}
-              className="flex justify-center flex-wrap gap-12 mt-16 border-t border-white/10 pt-10"
+              className="flex justify-center flex-wrap gap-8 sm:gap-12 mt-10 lg:mt-16 border-t border-white/10 pt-8 lg:pt-10"
             >
               <div className="text-center">
                 <div className="text-3xl font-black font-display tracking-tight text-white/90">
@@ -109,7 +109,7 @@ export default function Home() {
             </motion.div>
           </div>
 
-          <div className="lg:col-span-5 bg-[#100E2A] relative overflow-hidden flex items-center justify-center p-6 md:p-10">
+          <div className="lg:col-span-5 bg-[#100E2A] relative overflow-hidden flex items-center justify-center p-6 md:p-10 py-10 lg:py-0">
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(123,136,212,0.12),transparent_70%)]"></div>
             <div className="absolute top-0 right-0 w-2/3 h-1/2 bg-pink/10 blur-[80px] rounded-full"></div>
 
@@ -131,7 +131,7 @@ export default function Home() {
                 </p>
 
                 <Link href="/contact" className="group/drop">
-                  <div className="border-2 border-dashed border-white/25 py-16 rounded-lg bg-black/30 flex flex-col items-center justify-center transition-all group-hover/drop:border-gold/60 group-hover/drop:bg-gold/5 cursor-pointer">
+                  <div className="border-2 border-dashed border-white/25 py-10 md:py-16 rounded-lg bg-black/30 flex flex-col items-center justify-center transition-all group-hover/drop:border-gold/60 group-hover/drop:bg-gold/5 cursor-pointer">
                     <UploadCloud className="w-8 h-8 text-white/20 group-hover/drop:text-gold mb-4 transition-colors" />
                     <span className="text-[10px] font-black uppercase tracking-[0.2em] text-white/20 group-hover/drop:text-gold transition-colors">
                       Drop Files Into Digital Space
@@ -191,7 +191,7 @@ export default function Home() {
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
                   transition={{ delay: i * 0.1 }}
-                  className="p-12 border border-white/10 bg-brand-card hover:bg-[#201D38] transition-all group flex flex-col justify-between h-80 relative overflow-hidden"
+                  className="p-8 md:p-12 border border-white/10 bg-brand-card hover:bg-[#201D38] transition-all group flex flex-col justify-between min-h-[200px] md:h-72 lg:h-80 relative overflow-hidden"
                 >
                   <div className="absolute -right-4 -top-4 opacity-[0.03] scale-150 rotate-12 transition-transform group-hover:rotate-45 group-hover:scale-[2]">
                     <Sparkles className="w-32 h-32" />
