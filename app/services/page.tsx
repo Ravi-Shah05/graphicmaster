@@ -3,7 +3,7 @@
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import { motion } from 'motion/react';
-import { Scissors, PenTool, Layers, Maximize } from 'lucide-react';
+import { Scissors, PenTool, Layers, Maximize, Shirt, PenLine, Database, Palette } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 
@@ -55,6 +55,54 @@ const services = [
     imgBg: '#E8E4DF',
     imgPosition: 'object-cover object-center',
     label: '3D Puff Output',
+  },
+  {
+    id: 'virtual-sample',
+    title: 'Virtual Sample',
+    icon: <Shirt className="w-8 h-8" />,
+    description: 'Photorealistic digital proofs of your design placed on the finished product — before a single stitch or print is committed. Approve the look, catch issues early, skip the costly physical sample round.',
+    benefits: ['True-to-fabric render previews', 'Multi-garment & colorway mockups', 'Client-ready approval visuals'],
+    target: 'Brands, promotional suppliers, and decorators pitching to clients.',
+    img: '/images/client-1.jpeg',
+    imgBg: '#0A0A0A',
+    imgPosition: 'object-cover object-center',
+    label: 'Virtual Proof',
+  },
+  {
+    id: 'line-drawing',
+    title: 'Line Drawing',
+    icon: <PenLine className="w-8 h-8" />,
+    description: 'Clean, production-ready line art hand-traced from photos, sketches, or rough concepts. Precise, uniform strokes engineered for coloring pages, technical illustration, and print reproduction.',
+    benefits: ['Consistent, uniform stroke weight', 'Photo & sketch-to-line conversion', 'Print-ready, scalable outlines'],
+    target: 'Publishers, illustrators, apparel designers, and print studios.',
+    img: '/images/before-after-1.jpeg',
+    imgBg: '#ffffff',
+    imgPosition: 'object-cover object-bottom',
+    label: 'Line Art Output',
+  },
+  {
+    id: 'data-entry',
+    title: 'Data Entry',
+    icon: <Database className="w-8 h-8" />,
+    description: 'Accurate, high-volume data processing and digitization handled by a trained production team. From order catalogs to spreadsheets and databases — organized, verified, and delivered on schedule.',
+    benefits: ['99%+ accuracy with QA verification', 'Fast bulk & recurring turnarounds', 'Confidential, structured delivery'],
+    target: 'E-commerce stores, print shops, and businesses managing large catalogs.',
+    img: '/images/before-after-2.jpeg',
+    imgBg: '#0A0A0A',
+    imgPosition: 'object-cover object-center',
+    label: 'Structured Data',
+  },
+  {
+    id: 'colour-separation',
+    title: 'Colour Separation',
+    icon: <Palette className="w-8 h-8" />,
+    description: 'Screen-print-ready color separations that break your artwork into precise, press-optimized channels. Spot color, simulated process, and CMYK breakdowns tuned for clean registration and vibrant output.',
+    benefits: ['Spot, simulated & CMYK separations', 'Optimized ink & channel control', 'Press-ready films and setup'],
+    target: 'Screen printers and production houses running multi-color jobs.',
+    img: '/images/before-after-1.jpeg',
+    imgBg: '#ffffff',
+    imgPosition: 'object-cover object-bottom',
+    label: 'Separation Result',
   },
 ];
 

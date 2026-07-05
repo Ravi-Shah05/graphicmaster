@@ -3,7 +3,7 @@
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import { motion } from 'motion/react';
-import { Mail, Phone, MessageSquare, Clock, MapPin, CheckCircle } from 'lucide-react';
+import { Mail, MessageSquare, Clock, MapPin, CheckCircle } from 'lucide-react';
 import { useState } from 'react';
 
 export default function ContactPage() {
@@ -35,39 +35,50 @@ export default function ContactPage() {
               <div className="grid grid-cols-1 gap-10">
                 <div className="group">
                   <div className="text-[10px] font-black uppercase tracking-widest text-white/30 mb-4">Direct Communication</div>
-                  <a href="https://wa.me/your-number" className="flex items-center gap-6 group-hover:translate-x-2 transition-transform">
+                  <a href="https://wa.me/919913079900" className="flex items-center gap-6 group-hover:translate-x-2 transition-transform">
                     <div className="w-14 h-14 bg-green-500/10 border border-green-500/20 flex items-center justify-center text-green-500">
                       <MessageSquare className="w-6 h-6" />
                     </div>
                     <div>
                       <div className="text-xl font-black font-display uppercase tracking-tight">WhatsApp Instant</div>
-                      <div className="text-sm text-white/40">Response time: ~5 mins</div>
+                      <div className="text-sm text-white/40">+91 99130 79900 · Response time ~5 mins</div>
                     </div>
                   </a>
                 </div>
 
                 <div className="group">
-                  <div className="text-[10px] font-black uppercase tracking-widest text-white/30 mb-4">Email Feedback</div>
-                  <a href="mailto:production@jaidapixelora.com" className="flex items-center gap-6 group-hover:translate-x-2 transition-transform">
-                    <div className="w-14 h-14 bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-500">
-                      <Mail className="w-6 h-6" />
-                    </div>
-                    <div>
-                      <div className="text-xl font-black font-display uppercase tracking-tight italic">Technical Desk</div>
-                      <div className="text-sm text-white/40">production@jaidapixelora.com</div>
-                    </div>
-                  </a>
+                  <div className="text-[10px] font-black uppercase tracking-widest text-white/30 mb-4">Email Desks</div>
+                  <div className="space-y-4">
+                    <a href="mailto:support@jaidapixelora.com" className="flex items-center gap-6 group-hover:translate-x-2 transition-transform">
+                      <div className="w-14 h-14 bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-500">
+                        <Mail className="w-6 h-6" />
+                      </div>
+                      <div>
+                        <div className="text-xl font-black font-display uppercase tracking-tight italic">Support Desk</div>
+                        <div className="text-sm text-white/40">support@jaidapixelora.com</div>
+                      </div>
+                    </a>
+                    <a href="mailto:jaimin.rana@jaidapixelora.com" className="flex items-center gap-6 group-hover:translate-x-2 transition-transform">
+                      <div className="w-14 h-14 bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400">
+                        <Mail className="w-6 h-6" />
+                      </div>
+                      <div>
+                        <div className="text-xl font-black font-display uppercase tracking-tight italic">Project Lead</div>
+                        <div className="text-sm text-white/40">jaimin.rana@jaidapixelora.com</div>
+                      </div>
+                    </a>
+                  </div>
                 </div>
 
                 <div className="group">
-                  <div className="text-[10px] font-black uppercase tracking-widest text-white/30 mb-4">Internal Production Numbers</div>
+                  <div className="text-[10px] font-black uppercase tracking-widest text-white/30 mb-4">Studio Address</div>
                   <div className="flex items-center gap-6 group-hover:translate-x-2 transition-transform">
                     <div className="w-14 h-14 bg-white/5 border border-white/10 flex items-center justify-center text-gold">
-                      <Phone className="w-6 h-6" />
+                      <MapPin className="w-6 h-6" />
                     </div>
                     <div>
-                      <div className="text-xl font-black font-display uppercase tracking-tight">+1 (555) 092-4412</div>
-                      <div className="text-sm text-white/40 italic uppercase tracking-widest text-[10px]">Head Office - Support Line</div>
+                      <div className="text-xl font-black font-display uppercase tracking-tight">103 Maize Street</div>
+                      <div className="text-sm text-white/40 uppercase tracking-widest text-[10px]">Stittsville, ON · K2S 2T3</div>
                     </div>
                   </div>
                 </div>

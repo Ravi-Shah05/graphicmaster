@@ -71,7 +71,7 @@ export default function Home() {
                   Send Artwork
                 </Link>
                 <Link
-                  href="https://wa.me/your-number"
+                  href="https://wa.me/919913079900"
                   target="_blank"
                   className="px-8 py-4 border border-white/20 text-white rounded-full font-black uppercase tracking-widest text-xs hover:bg-white/5 transition-all flex items-center gap-3"
                 >
@@ -296,7 +296,7 @@ export default function Home() {
                   Send Original Artwork
                 </Link>
                 <Link
-                  href="https://wa.me/your-number"
+                  href="https://wa.me/919913079900"
                   className="w-full sm:w-auto px-12 py-5 border-2 border-white text-white font-black uppercase text-xs tracking-widest hover:bg-white hover:text-black transition-all italic"
                 >
                   Rush Request via WhatsApp

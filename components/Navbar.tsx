@@ -34,7 +34,7 @@ export default function Navbar() {
         <Link href="/" className="flex items-center group flex-shrink-0">
           <div className="relative h-10 w-36 lg:h-14 lg:w-52 transition-opacity group-hover:opacity-80">
             <Image
-              src="/images/jaida-logo-cropped.png"
+              src="/images/jaida-logo.png"
               alt="Jaida Pixelora"
               fill
               className="object-contain object-left"
@@ -59,7 +59,7 @@ export default function Navbar() {
         {/* Desktop right buttons — 1024 px and up only */}
         <div className="hidden lg:flex items-center gap-3">
           <Link
-            href="https://wa.me/your-number"
+            href="https://wa.me/919913079900"
             target="_blank"
             className="flex items-center gap-2 px-4 py-2 border border-white/20 rounded-full text-[10px] font-bold uppercase tracking-wider hover:bg-white hover:text-black transition-all whitespace-nowrap"
           >
@@ -160,7 +160,7 @@ export default function Navbar() {
                 Send Artwork
               </Link>
               <Link
-                href="https://wa.me/your-number"
+                href="https://wa.me/919913079900"
                 target="_blank"
                 onClick={() => setOpen(false)}
                 className="flex items-center justify-center gap-3 w-full py-4 border border-white/20 text-white font-black uppercase text-[11px] tracking-widest rounded-full hover:bg-white/5 transition-colors"

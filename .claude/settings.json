@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp \"/private/tmp/claude-501/-Users-ravishah-Documents-graphicmaster--1-/cd54b347-a8c5-4cdf-86f7-4dfafeda1309/scratchpad/notagline.png\" public/images/jaida-logo.png)",
+      "Bash(python3 -c \"from PIL import Image; print\\('final', Image.open\\('public/images/jaida-logo.png'\\).size\\)\")",
+      "Bash(cp \"/private/tmp/claude-501/-Users-ravishah-Documents-graphicmaster--1-/cd54b347-a8c5-4cdf-86f7-4dfafeda1309/scratchpad/clean.png\" public/images/jaida-logo.png)",
+      "Bash(python3 -c \"from PIL import Image; i=Image.open\\('public/images/jaida-logo.png'\\); print\\('final', i.size, i.mode\\)\")"
+    ]
+  }
+}

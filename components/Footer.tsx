@@ -12,7 +12,7 @@ export default function Footer() {
           <div className="mb-4">
             <div className="relative h-10 w-36">
               <Image
-                src="/images/jaida-logo-cropped.png"
+                src="/images/jaida-logo.png"
                 alt="Jaida Pixelora"
                 fill
                 className="object-contain object-left"
@@ -41,15 +41,16 @@ export default function Footer() {
           <div className="flex flex-col gap-2">
             <span className="text-white/60">Support</span>
             <Link href="/contact" className="hover:text-gold transition-colors">Contact</Link>
-            <Link href="https://wa.me/your-number" className="hover:text-gold transition-colors">WhatsApp</Link>
+            <Link href="https://wa.me/919913079900" className="hover:text-gold transition-colors">WhatsApp</Link>
+            <a href="mailto:support@jaidapixelora.com" className="hover:text-gold transition-colors normal-case tracking-normal">support@jaidapixelora.com</a>
           </div>
         </div>
       </div>
 
       <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between text-[10px] font-bold uppercase tracking-[0.2em] text-white/20">
-        <div className="flex gap-8 mb-4 md:mb-0">
-          <span>Global Service Office</span>
-          <span className="text-white/40">Production Desk: +1 (555) 092-4412</span>
+        <div className="flex flex-wrap gap-x-8 gap-y-2 mb-4 md:mb-0">
+          <span>103 Maize Street, Stittsville, ON · K2S 2T3</span>
+          <span className="text-white/40">WhatsApp: +91 99130 79900</span>
         </div>
         <div className="flex gap-8">
           <Link href="#" className="hover:text-white transition-colors">Privacy</Link>
@@ -61,7 +62,7 @@ export default function Footer() {
       {/* Sticky Mobile WhatsApp CTA */}
       <div className="md:hidden fixed bottom-6 right-6 z-50">
         <Link
-          href="https://wa.me/your-number"
+          href="https://wa.me/919913079900"
           target="_blank"
           className="w-14 h-14 bg-green-500 text-white rounded-full flex items-center justify-center shadow-xl border-4 border-black animate-bounce"
         >
