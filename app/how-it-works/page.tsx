@@ -82,7 +82,7 @@ export default function HowItWorksPage() {
                </div>
                <h3 className="text-3xl font-black font-display uppercase tracking-tighter mb-6">Experience Zero-Friction Production.</h3>
                <p className="text-white/40 mb-10 leading-relaxed font-light max-w-xl">
-                 Most orders are processed, digitized, quality-checked, and delivered in under 12 hours. We operate 24/5 to ensure your production schedule never stops.
+                 Most Quotations are processed, digitized, quality-checked, and delivered in under 12 hours. We operate 24/5 to ensure your production schedule never stops.
                </p>
                <div className="flex flex-wrap gap-4">
                   <Link href="/contact" className="px-10 py-5 bg-gradient-to-r from-gold to-pink text-white font-black uppercase text-xs tracking-widest hover:opacity-90 transition-opacity">

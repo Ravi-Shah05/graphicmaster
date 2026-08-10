@@ -4,6 +4,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import { motion } from 'motion/react';
 import { Mail, MessageSquare, Clock, MapPin, CheckCircle } from 'lucide-react';
+import { paymentMethods } from '@/lib/payment-methods';
 import { useState } from 'react';
 
 export default function ContactPage() {
@@ -77,9 +78,27 @@ export default function ContactPage() {
                       <MapPin className="w-6 h-6" />
                     </div>
                     <div>
-                      <div className="text-xl font-black font-display uppercase tracking-tight">103 Maize Street</div>
-                      <div className="text-sm text-white/40 uppercase tracking-widest text-[10px]">Stittsville, ON · K2S 2T3</div>
+                      <div className="text-xl font-black font-display uppercase tracking-tight">Vadodara</div>
+                      <div className="text-sm text-white/40 uppercase tracking-widest text-[10px]">Gujarat, India</div>
                     </div>
+                  </div>
+                </div>
+
+                <div className="group">
+                  <div className="text-[10px] font-black uppercase tracking-widest text-white/30 mb-4">Accepted Payment Methods</div>
+                  <p className="text-sm text-white/40 mb-5">
+                    PayPal: <a href="mailto:support@jaidapixelora.com" className="text-gold hover:underline">support@jaidapixelora.com</a>
+                  </p>
+                  <div className="grid grid-cols-3 sm:grid-cols-4 gap-3">
+                    {paymentMethods.map(({ name, Icon, color }) => (
+                      <div
+                        key={name}
+                        title={name}
+                        className="aspect-[4/3] bg-white rounded-lg shadow-[0_8px_20px_-6px_rgba(0,0,0,0.4)] flex items-center justify-center p-4 hover:scale-105 transition-transform"
+                      >
+                        <Icon className="w-full h-full max-w-[36px] max-h-[36px]" style={{ color }} />
+                      </div>
+                    ))}
                   </div>
                 </div>
               </div>
@@ -149,7 +168,7 @@ export default function ContactPage() {
 
                     <div className="pt-4">
                       <button type="submit" className="w-full py-5 bg-gradient-to-r from-gold to-pink text-white font-black uppercase text-xs tracking-[0.3em] hover:opacity-90 transition-opacity shadow-[0_20px_40px_-10px_rgba(107,119,200,0.3)]">
-                        Launch Production Order
+                        Launch Production Quotation
                       </button>
                     </div>
 

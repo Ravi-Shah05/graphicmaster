@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import { paymentMethods } from '@/lib/payment-methods';
 
 export default function Footer() {
   return (
@@ -47,14 +48,19 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between text-[10px] font-bold uppercase tracking-[0.2em] text-white/20">
-        <div className="flex flex-wrap gap-x-8 gap-y-2 mb-4 md:mb-0">
-          <span>103 Maize Street, Stittsville, ON · K2S 2T3</span>
+      <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-4 text-[10px] font-bold uppercase tracking-[0.2em] text-white/20">
+        <div className="flex flex-wrap gap-x-8 gap-y-2">
+          <span>Vadodara, Gujarat, India</span>
           <span className="text-white/40">WhatsApp: +91 99130 79900</span>
         </div>
-        <div className="flex gap-8">
-          <Link href="#" className="hover:text-white transition-colors">Privacy</Link>
-          <Link href="#" className="hover:text-white transition-colors">Terms</Link>
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+          <div className="flex items-center gap-2.5">
+            {paymentMethods.map(({ name, Icon, color }) => (
+              <Icon key={name} title={name} className="w-3.5 h-3.5 opacity-60 hover:opacity-100 transition-opacity" style={{ color }} />
+            ))}
+          </div>
+          <Link href="/privacy" className="hover:text-white transition-colors">Privacy</Link>
+          <Link href="/terms" className="hover:text-white transition-colors">Terms</Link>
           <span className="text-white/10 italic">©2025 JAIDA PIXELORA™</span>
         </div>
       </div>
