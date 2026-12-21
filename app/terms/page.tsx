@@ -67,7 +67,7 @@ const sections = [
   {
     title: '11. Governing Law',
     body: [
-      'These terms are governed by the laws of Gujarat, India, without regard to conflict-of-law principles. Any disputes will be subject to the jurisdiction of the courts of Vadodara, Gujarat.',
+      'These terms are governed by the laws of Stittsville, Canada, without regard to conflict-of-law principles. Any disputes will be subject to the jurisdiction of the courts of Stittsville, Canada.',
     ],
   },
   {

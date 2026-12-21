@@ -50,7 +50,7 @@ export default function Footer() {
 
       <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-4 text-[10px] font-bold uppercase tracking-[0.2em] text-white/20">
         <div className="flex flex-wrap gap-x-8 gap-y-2">
-          <span>Vadodara, Gujarat, India</span>
+          <span>103 maize street,Stittsville K2S2T3</span>
           <span className="text-white/40">WhatsApp: +91 99130 79900</span>
         </div>
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3">

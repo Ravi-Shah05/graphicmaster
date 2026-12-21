@@ -78,8 +78,8 @@ export default function ContactPage() {
                       <MapPin className="w-6 h-6" />
                     </div>
                     <div>
-                      <div className="text-xl font-black font-display uppercase tracking-tight">Vadodara</div>
-                      <div className="text-sm text-white/40 uppercase tracking-widest text-[10px]">Gujarat, India</div>
+                      <div className="text-xl font-black font-display uppercase tracking-tight">Stittsville</div>
+                      <div className="text-sm text-white/40 uppercase tracking-widest text-[10px]">103 maize street, Stittsville, K2S2T3</div>
                     </div>
                   </div>
                 </div>
